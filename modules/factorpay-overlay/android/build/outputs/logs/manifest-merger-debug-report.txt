@@ -1,0 +1,52 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:1:1-20:12
+INJECTED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:1:1-20:12
+	package
+		INJECTED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:1:11-69
+uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:2:3-93
+	android:name
+		ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:2:20-90
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:3:3-75
+	android:name
+		ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:3:20-72
+uses-permission#android.permission.VIBRATE
+ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:4:3-64
+	android:name
+		ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:4:20-61
+application
+ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:6:3-19:17
+service#expo.modules.factorpayoverlay.IfoodAccessibilityService
+ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:7:5-18:15
+	android:label
+		ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:10:7-53
+	android:exported
+		ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:9:7-30
+	android:permission
+		ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:11:7-73
+	android:name
+		ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:8:7-77
+intent-filter#action:name:android.accessibilityservice.AccessibilityService
+ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:12:7-14:23
+action#android.accessibilityservice.AccessibilityService
+ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:13:9-84
+	android:name
+		ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:13:17-81
+meta-data#android.accessibilityservice
+ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:15:7-17:64
+	android:resource
+		ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:17:9-61
+	android:name
+		ADDED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:16:9-52
+uses-sdk
+INJECTED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml
+INJECTED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml

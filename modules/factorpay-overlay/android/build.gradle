@@ -1,0 +1,14 @@
+group = 'expo.modules.factorpayoverlay'
+version = '1.0.0'
+
+apply plugin: 'com.android.library'
+apply plugin: 'expo-module-gradle-plugin'
+
+android {
+  namespace 'expo.modules.factorpayoverlay'
+  compileSdk 37
+
+  defaultConfig {
+    minSdk 24
+  }
+}

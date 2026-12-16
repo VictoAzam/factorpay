@@ -1,0 +1,47 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="expo.modules.factorpayoverlay" >
+4
+5    <uses-sdk android:minSdkVersion="24" />
+5-->INJECTED
+5-->INJECTED
+6
+7    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+7-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:2:3-93
+7-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:2:20-90
+8    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+8-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:3:3-75
+8-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:3:20-72
+9    <uses-permission android:name="android.permission.VIBRATE" />
+9-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:4:3-64
+9-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:4:20-61
+10
+11    <application>
+11-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:6:3-19:17
+12        <service
+12-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:7:5-18:15
+13            android:name="expo.modules.factorpayoverlay.IfoodAccessibilityService"
+13-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:8:7-77
+14            android:exported="true"
+14-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:9:7-30
+15            android:label="FactorPay • Leitor de Corridas"
+15-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:10:7-53
+16            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+16-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:11:7-73
+17            <intent-filter>
+17-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:12:7-14:23
+18                <action android:name="android.accessibilityservice.AccessibilityService" />
+18-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:13:9-84
+18-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:13:17-81
+19            </intent-filter>
+20
+21            <meta-data
+21-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:15:7-17:64
+22                android:name="android.accessibilityservice"
+22-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:16:9-52
+23                android:resource="@xml/accessibility_service_config" />
+23-->C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\AndroidManifest.xml:17:9-61
+24        </service>
+25    </application>
+26
+27</manifest>

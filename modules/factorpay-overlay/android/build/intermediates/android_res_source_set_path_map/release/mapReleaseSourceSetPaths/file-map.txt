@@ -1,0 +1,9 @@
+expo.modules.factorpayoverlay.factorpay-overlay-pngs-0 C:\dev\factorpay-app\modules\factorpay-overlay\android\build\generated\res\pngs\release
+expo.modules.factorpayoverlay.factorpay-overlay-updated_navigation_xml-1 C:\dev\factorpay-app\modules\factorpay-overlay\android\build\generated\updated_navigation_xml\release
+expo.modules.factorpayoverlay.factorpay-overlay-mergeReleaseResources-2 C:\dev\factorpay-app\modules\factorpay-overlay\android\build\intermediates\incremental\release\mergeReleaseResources\merged.dir
+expo.modules.factorpayoverlay.factorpay-overlay-mergeReleaseResources-3 C:\dev\factorpay-app\modules\factorpay-overlay\android\build\intermediates\incremental\release\mergeReleaseResources\stripped.dir
+expo.modules.factorpayoverlay.factorpay-overlay-release-4 C:\dev\factorpay-app\modules\factorpay-overlay\android\build\intermediates\merged_res\release\mergeReleaseResources
+expo.modules.factorpayoverlay.factorpay-overlay-release-5 C:\dev\factorpay-app\modules\factorpay-overlay\android\build\intermediates\packaged_res\release\packageReleaseResources
+expo.modules.factorpayoverlay.factorpay-overlay-main-6 C:\dev\factorpay-app\modules\factorpay-overlay\android\src\main\res
+expo.modules.factorpayoverlay.factorpay-overlay-release-7 C:\dev\factorpay-app\modules\factorpay-overlay\android\src\release\res
+gradleHome-0 C:\Users\Azambuja Primo\.gradle
